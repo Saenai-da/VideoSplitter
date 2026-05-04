@@ -1,0 +1,9 @@
+# Generated video files
+converted.mov
+converted.mp4
+part_*.mov
+part_*.mp4
+
+# Local temp files
+*.tmp
+*.log
